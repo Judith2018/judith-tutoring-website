@@ -60,3 +60,4 @@ if (bookingForm) {
     bookingForm.reset();
   });
 }
+
