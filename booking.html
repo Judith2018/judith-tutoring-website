@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Session</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">Judith Tutoring</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="booking">
+    <h2>Book a Tutoring Session</h2>
+    <form id="booking-form">
+      <label for="name">Your Name</label>
+      <input id="name" type="text" required>
+
+      <label for="email">Your Email</label>
+      <input id="email" type="email" required>
+
+      <label for="subject">Subject</label>
+      <select id="subject" required>
+        <option value="Mathematics">Mathematics</option>
+        <option value="English">English</option>
+        <option value="Homework Assistance">Homework Assistance</option>
+      </select>
+
+      <label for="date">Preferred Date</label>
+      <input id="date" type="date" required>
+
+      <button type="submit">Confirm Booking</button>
+    </form>
+
+    <p id="confirmation-message" style="margin-top:20px; font-weight:bold; color:#6c63ff;"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
